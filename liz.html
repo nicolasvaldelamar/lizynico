@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liz Katherine mi primera pagina web</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header>
+        <img src="./imagen.jpeg" alt="imagen de liz katherine" width="100" height="100">
+        <h1>Mi primera pagina web</h1>
+        <h1>Mi primera pagina web</h1>
+        <h1>Mi primera pagina web</h1>
+        <h1>Salario maximo: </h1>
+        <p id="salarioMaximo"></p>
+    </header>
+    <main>
+        <p class="lizparrafo" >Esta es la pagina principal de mi primera pagina web.</p>
+        <p id="lizparrafo2">Esta es la pagina principal de mi primera pagina web.</p>
+    </main>
+    <form action="mailto:lizkatherine100@gmail.com">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <button type="submit">Enviar</button>
+    </form>
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+        </tr>
+        <tr>
+            <td>Liz Katherine</td>
+        </tr>
+        <tr>
+            <td>lizkatherine100@gmail.com</td>
+        </tr>
+    </table>
+    <footer>
+        <p>Copyright 2025</p>
+    </footer>
+    <script>
+        let nombre = "Liz Katherine";
+        let edad = 20;
+        let ciudad = "Bogota";
+        let email = "lizkatherine100@gmail.com";
+        let telefono = "3178901234";
+        let direccion = "Calle 123 # 45-67";
+        let cargo = "Desarrolladora";
+        let empresa = "Empresa XYZ";
+        let salario = 1000000;
+        let salarios = [1000000, 500000, 3000000, 4000000, 5000000];
+        let salarioMaximo = Math.max(...salarios);
+        let salarioMaximoElement = document.getElementById('salarioMaximo')
+        for (let i = 0; i < salarios.length; i++) {
+            salarioMaximoElement.innerHTML += salarios[i] + " ";
+        }
+       
+    </script>
+</body>
+
+</html>
